@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#7a3b5e">
+<title>Shop admin</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<style>
+  .tabs{display:flex;gap:6px;overflow-x:auto;margin:6px 0 10px}
+  .tabs button{flex:none}
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+  @media(min-width:700px){.stats{grid-template-columns:repeat(4,1fr)}}
+  .stat{background:#fff;border-radius:12px;padding:12px}
+  .stat b{display:block;font-size:20px}
+  .order{background:#fff;border-radius:12px;padding:12px;margin-bottom:10px}
+  .order .head{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+  .order select{width:auto;padding:8px}
+  .prow{display:flex;gap:10px;align-items:center;background:#fff;border-radius:12px;padding:8px;margin-bottom:8px}
+  .prow img{width:56px;height:56px;border-radius:8px;object-fit:cover;background:#eee;flex:none}
+  .prow .info{flex:1;min-width:0;font-size:14px}
+  .off{opacity:.5}
+  .preview{width:120px;height:120px;border-radius:10px;object-fit:cover;background:#eee;margin-top:8px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .cbadge{display:inline-block;background:#d93a5e;color:#fff;border-radius:10px;font-size:12px;font-weight:700;padding:0 7px;min-width:18px;text-align:center}
+  .cbadge[hidden]{display:none}
+  .chip.on .cbadge{background:#fff;color:var(--brand)}
+  .chatrow{width:100%;border:0;text-align:left;font:inherit;cursor:pointer;color:inherit}
+  .chat{padding-bottom:12px;max-height:55vh;overflow-y:auto}
+  .prow .btn.small{flex:none}
+  @media(max-width:520px){.prow{flex-wrap:wrap}.prow .info{flex-basis:100%}}
+</style>
+</head>
+<body>
+<header class="top"><a href="#" class="brand" id="brand">Shop admin</a><a href="/" class="toplink" target="_blank">View shop</a><button class="btn small ghost" id="logout" hidden>Log out</button></header>
+<main id="view"></main>
+<div id="toast" class="toast" hidden></div>
+<script src="/admin.js" defer></script>
+</body>
+</html>

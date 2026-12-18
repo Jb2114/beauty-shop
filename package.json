@@ -1,0 +1,21 @@
+{
+  "name": "beauty-shop",
+  "version": "1.0.0",
+  "description": "Cosmetics shop: product catalogue + cash-on-delivery orders",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "seed": "node --disable-warning=ExperimentalWarning seed.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.22.3",
+    "multer": "^2.5.0"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "private": true
+}

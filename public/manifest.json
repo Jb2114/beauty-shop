@@ -1,0 +1,11 @@
+{
+  "name": "Beauty Shop",
+  "short_name": "Beauty Shop",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf7f8",
+  "theme_color": "#7a3b5e",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
